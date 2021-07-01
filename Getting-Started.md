@@ -1,3 +1,13 @@
+# Terminology and motivation for the experiments
+
+- vbp: vanilla backprop, i.e. the standard backpropagation algorithm
+- fa: feedback alignment
+- dyn_pseudo: dynamical pseudobackpropagation with learning of the backward weights
+- pseudo_backprop: backprop without learning of backward weights, but instead setting them to the pseudoinverse of the forward weights
+- gen_pseudo: generalized pseudobackprop. Same as pseudo_backprop, but using the data-specific pseudoinverse
+
+The last two classes are not efficient, as calculation of the pseudoinverse is a time-consuming calculation. They are only implemented in order to compare with dyn_pseudo.
+
 # Installation
 
 The project consists of two git repositories:
