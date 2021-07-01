@@ -2,7 +2,7 @@ Welcome to the pseudoBackprop wiki! You find here the documentation for the proj
 
 The project consists of two git repositories.
 - The basic functionalities and the learning models are defined in [pseudoBackprop](https://github.com/unibe-cns/pseudoBackprop)
-- The log of the experiments and the functionality to run parameter-scans is in [exp_pseudo_backprop](https://github.com/unibe-cns/exp_pseudo_backprop)
+- The log of the experiments and the functionality to run parameter-scans is in [exp_pseudo_backprop](https://github.com/unibe-cns/exp_pseudo_backprop). When running a scan in exp_pseudo, the corresponding function is called from pseudoBackprop
 
 For the sake of simplicity the documentation is only in this single wiki.
 
