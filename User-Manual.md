@@ -1,6 +1,15 @@
 The user Manual describes the usage of the user-facing functionalities of the project.
 
-## Training and testing a single setup on the MNIST dataset
+# Functionalities
+
+After installation, the following commands are available:
+
+|batch\_size|number| size of minibatch; number of examples used per iteration|
+|layers|list of integers|Number of neurons in the layers. The first layer is the input.|
+
+
+
+# Training and testing a single setup on the MNIST dataset
 
 The training takes the configurations from the specified json file and trains a single model on the MNIST dataset. The in-between results are saved for further testing
 
