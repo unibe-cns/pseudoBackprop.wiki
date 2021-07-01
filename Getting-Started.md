@@ -1,8 +1,8 @@
 # Installation
 
 The project consists of two git repositories:
-[pseudo backrop](https://github.com/afkungl/pseudoBackprop)
-[experiments](https://github.com/afkungl/exp_pseudo_backprop)
+[pseudo backprop](https://github.com/unibe-cns/pseudoBackprop)
+[experiments](https://github.com/unibe-cns/exp_pseudo_backprop)
 
 For the installation pull and install the packages locally with pip:
 ```bash
@@ -32,8 +32,8 @@ The exp_pseudo_backprop repository does not have (yet) any tests
 Starting from a fresh bash. First install the Pytorch on the CSCS cluster following the tutorial.
 Set up a new environment and activate it:
 ```bash
-python -m venv --system-site-packages myvenv
-source ./myvenv/bin/activate
+python -m venv --system-site-packages ~/venv/pbp
+source ~/venv/bin/activate
 ```
 Then clone and install the repositories as above:
 ```bash
