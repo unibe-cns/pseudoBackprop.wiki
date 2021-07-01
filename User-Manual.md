@@ -67,7 +67,7 @@ Entries: (entries in brackets are only required by specific models)
 |dataset|string|Dataset to be used: mnist or cifar10|
 |dataset\_path|string, relative path|path to the dataset, if not found it will be downloaded|
 |(backwards_learning_rate)| float or list of floats | *only dyn_pseudo:* backwards learning rate|
-|(size_of_regularizer)| float or list of floats | *only dyn_pseudo:* size of regularizers per layer |
+|(size_of_regularizer)| float or list of floats | *only dyn_pseudo:* size of regularizers in each layer |
 |(regularizer_decay)| **false** or float or list of floats | *only dyn_pseudo:* if nonzero, mismatch energy is calculated. If this is constant, regularizer is multiplied by decay constant |
 |(pinverse\_recalc)|int| *only pseudo_backprop and gen_pseudo:* After how many iterations will be the (generalized) pseudoinverse recalculated|
 |(gen\_samples)|integer| *only pseudo_backprop and gen_pseudo:* how many examples are used for calculating the generalized pseudo-inverse|
