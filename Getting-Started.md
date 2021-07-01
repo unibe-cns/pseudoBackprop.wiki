@@ -1,5 +1,7 @@
 # Terminology and motivation for the experiments
 
+These repos implement standard experiments for various algorithms using standard tests (MNIST, CIFAR, ...):
+
 - vbp: vanilla backprop, i.e. the standard backpropagation algorithm
 - fa: feedback alignment
 - dyn_pseudo: dynamical pseudobackpropagation with learning of the backward weights
