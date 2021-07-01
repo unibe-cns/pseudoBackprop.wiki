@@ -51,6 +51,8 @@ An example for the _model_config.json_ file is:
 }
 ```
 
+Entries: (entries in brackets are only required by specific models)
+
 | Entry        | Type           | Meaning  |
 | :------------- |:-------------| -----:|
 |batch\_size|number| size of minibatch; number of examples used per iteration|
@@ -64,11 +66,11 @@ An example for the _model_config.json_ file is:
 |random\_seed|int|Random number seed to be set|
 |dataset|string|Dataset to be used: mnist or cifar10|
 |dataset\_path|string, relative path|path to the dataset, if not found it will be downloaded|
-|(backwards_learning_rate)| float or list of floats | |
-|(size_of_regularizer)| float or list of floats | |
-|(regularizer_decay)| None or float or list of floats | |
-|(pinverse\_recalc)|int|After how many iterations will be the (generalized) pseudoinverse recalculated|
-|(gen\_samples)|integer|how many examples are used for calculating the generalized pseudo-inverse|
+|(backwards_learning_rate)| float or list of floats | *only dyn_pseudo:* backwards learning rate|
+|(size_of_regularizer)| float or list of floats | *only dyn_pseudo:* size of regularizers per layer |
+|(regularizer_decay)| **false** or float or list of floats | *only dyn_pseudo:* if nonzero, mismatch energy is calculated. If this is constant, regularizer is multiplied by decay constant |
+|(pinverse\_recalc)|int| *only pseudo_backprop and gen_pseudo:* After how many iterations will be the (generalized) pseudoinverse recalculated|
+|(gen\_samples)|integer| *only pseudo_backprop and gen_pseudo:* how many examples are used for calculating the generalized pseudo-inverse|
 
 The potential entries for the model\_type are:
 - __backprop__: the standard backpropagation algorithm.
