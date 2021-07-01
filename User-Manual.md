@@ -8,9 +8,10 @@ After installation, the following commands are available:
 | :------------- |:-------------| 
 | `pseudo_backprop.experiments.train_mnist` | run training using model file and dataset specified (not just MNIST). Produces a folder with snapshots of the model every 10k samples. | 
 | `pseudo_backprop.experiments.test_mnist` | evaluates model saved by train_mnist. Saves a csv with training and test results. |
-| `pseudo_backprop.experiments.eval_dyn_pseudo` | only for class **dyn_pseudo**. Loads model saved by train_mnist and calculates angle between backwards weights and data-specific pseudoinverse of the forward weights. Saves a csv with train results and various angle measurements. |
+| `pseudo_backprop.experiments.eval_dyn_pseudo` | **only for class dyn_pseudo**. Loads model saved by train_mnist and calculates angle between backwards weights and data-specific pseudoinverse of the forward weights. Saves a csv with train results and various angle measurements. |
+| `exp_pseudo_backprop.single_run` |  |
 
-Run them with `python -m COMMAND`.
+Run them with `python -m COMMAND --params PARAMS.json`. Don't forget to add the appropriate `.json`, see below.
 
 
 # Training and testing a single setup on the MNIST dataset
