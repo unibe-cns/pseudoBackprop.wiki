@@ -4,9 +4,10 @@ The user Manual describes the usage of the user-facing functionalities of the pr
 
 After installation, the following commands are available:
 
+| Entry        | Type           | Meaning  |
+| :------------- |:-------------| -----:|
 |batch\_size|number| size of minibatch; number of examples used per iteration|
 |layers|list of integers|Number of neurons in the layers. The first layer is the input.|
-
 
 
 # Training and testing a single setup on the MNIST dataset
