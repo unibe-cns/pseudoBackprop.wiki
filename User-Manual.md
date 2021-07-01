@@ -62,16 +62,20 @@ An example for the _model_config.json_ file is:
 |momentum|float|the momentum term in the pytorch sgd grad descent optimization|
 |weight\_decay|float|weight decay term with L2 regularization|
 |random\_seed|int|Random number seed to be set|
-|pinverse\_recalc|int|After how many iterations will be the (generalized) pseudoinverse recalculated|
-|gen\_samples|integer|how many examples are used for calculating the generalized pseudo-inverse|
 |dataset|string|Dataset to be used: mnist or cifar10|
 |dataset\_path|string, relative path|path to the dataset, if not found it will be downloaded|
+|(backwards_learning_rate)| float or list of floats | |
+|(size_of_regularizer)| float or list of floats | |
+|(regularizer_decay)| None or float or list of floats | |
+|(pinverse\_recalc)|int|After how many iterations will be the (generalized) pseudoinverse recalculated|
+|(gen\_samples)|integer|how many examples are used for calculating the generalized pseudo-inverse|
 
 The potential entries for the model\_type are:
 - __backprop__: the standard backpropagation algorithm.
 - __fa__ : feedback alignment following to Lillicrap et al. (2016). The backward weights are drawn from the same probability distribution as the forward weights.
-- __pseudo_backprop__ : Pseudobackprop algorithm. The backward weights are set as the Moore-Penrose Pseudoinverse.
-- __gen_pseudo__ : Generalized pseudobackprop algorithm. The backward weights are set as the generalized pseudoinverse of the forward weights.
+- __dyn_pseudo__: dynamical pseudobackprop. Backwards weights are updated at every step.
+- __pseudo_backprop__ : Pseudobackprop algorithm. The backward weights are set to the Moore-Penrose Pseudoinverse of the forward weights every *pinverse\_recalc* steps, but do not evolve in between.
+- __gen_pseudo__ : data-specific pseudobackprop algorithm. The backward weights are set to the data-specific pseudoinverse of the forward weights every *pinverse\_recalc* steps, but do not evolve in between.
 
 The pinverse\_recalc is only applicable for the pseudo backrpop and the generalized pseudobackprop algorithm, otherwise they are ignored.
 The gen\_samples is only applicable for the generalized pseudoinverse algorithm, otherwise it is ignored.
