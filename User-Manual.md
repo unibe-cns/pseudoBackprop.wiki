@@ -4,9 +4,9 @@ The user Manual describes the usage of the user-facing functionalities of the pr
 
 After installation, the following commands are available:
 
-| Entry        | Type           | Meaning  |
+| Command        | Function  | Example |
 | :------------- |:-------------| -----:|
-|batch\_size|number| size of minibatch; number of examples used per iteration|
+| `pseudo_backprop.experiments.train_mnist` |number| size of minibatch; number of examples used per iteration|
 |layers|list of integers|Number of neurons in the layers. The first layer is the input.|
 
 
