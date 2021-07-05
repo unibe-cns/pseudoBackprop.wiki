@@ -45,7 +45,7 @@ Starting from a fresh bash. First install the Pytorch on the CSCS cluster follow
 Set up a new environment and activate it:
 ```bash
 python -m venv --system-site-packages ~/venv/pbp
-source ~/venv/bin/activate
+source ~/venv/pbp/bin/activate
 ```
 Then clone and install the repositories as above:
 ```bash
