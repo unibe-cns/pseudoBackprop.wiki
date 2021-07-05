@@ -18,13 +18,13 @@ The project consists of two git repositories:
 
 For the installation pull and install the packages locally with pip:
 ```bash
-git clone git@github.com:afkungl/pseudoBackprop.git
+git clone git@github.com:unibe-cns/pseudoBackprop.git
 cd pseudoBackprop
 pip install .
 ```
 and similarly
 ```bash
-git clone git@github.com:afkungl/exp_pseudo_backprop.git
+git clone git@github.com:unibe-cns/exp_pseudo_backprop.git
 cd exp_pseudo_backprop
 pip install .
 ```
@@ -49,13 +49,13 @@ source ~/venv/pbp/bin/activate
 ```
 Then clone and install the repositories as above:
 ```bash
-git clone git@github.com:afkungl/pseudoBackprop.git
+git clone git@github.com:unibe-cns/pseudoBackprop.git
 cd pseudoBackprop
 pip install .
 ```
 and similarly
 ```bash
-git clone git@github.com:afkungl/exp_pseudo_backprop.git
+git clone git@github.com:unibe-cns/exp_pseudo_backprop.git
 cd exp_pseudo_backprop
 pip install .
 ```
@@ -95,7 +95,7 @@ python -m exp_pseudo_backprop.multiple_exps --command plot
 ```
 The simulations expect a `master` folder and a parameter files in the master folder: `params_fa.json`, `params_gen_pseudo.json`, `params_pseudo_backprop.json` and `params_vbp.json`. The exact names are expected. Further an `exp_control.json` file is required in the `master` folder that describes the metaparameters of the parametersweep. Carrying out all the experiments will produce the results `res_bp.npz`, `res_fa.npz`, `res_gen_pseudo.npz` and `res_pseudo.npz`. Further, it produces the output plots `exp_results_median.png` and `exp_results_lines.png`.
 
-For more information on the functionalities see [User Manual](https://github.com/afkungl/pseudoBackprop/wiki/User-Manual).
+For more information on the functionalities see [User Manual](https://github.com/unibe-cns/pseudoBackprop/wiki/User-Manual).
 
 ## Running a experiments on the CSCS
 
