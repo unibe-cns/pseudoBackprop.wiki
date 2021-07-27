@@ -13,6 +13,7 @@ After installation, the following modules are available:
 | `exp_pseudo_backprop.single_exps` | same as single_run, but for all implemented models |
 | `exp_pseudo_backprop.multiple_exps` | same as single_exps, but for multiple repetitions with different seeds |
 | `exp_pseudo_backprop.scan_learning_rate` | provided a list of learning rates (and backwards learning rates for dyn_pseudo), creates subfolders each with one parameter file and runs them as separate jobs |
+| `exp_pseudo_backprop.plot_reps` | run in any folder with subdirectories rep0, rep1, ... to produce plots (epochs vs train/test results). No params required |
 
 Run them with `python -m MODULE --params PARAMS.json`. Don't forget to add the appropriate `.json`, see below. For the `exp_pseudo_backprop` modules, you also need the appropriate command, see below.
 
