@@ -48,7 +48,8 @@ An example for the _model_config.json_ file is:
     "pinverse_recalc": 500,
     "gen_samples": 60000,
     "dataset": "mnist",
-    "dataset_path": "../../../../dataset/mnist"
+    "dataset_path": "../../../../dataset/mnist",
+    "weight_init": "uniform_"
 }
 ```
 
@@ -72,6 +73,10 @@ Entries: (entries in brackets are only required by specific models)
 |(regularizer_decay)| **false** or float or list of floats | *only dyn_pseudo:* if nonzero, mismatch energy is calculated. If this is constant, regularizer is multiplied by decay constant |
 |(pinverse\_recalc)|int| *only pseudo_backprop and gen_pseudo:* After how many iterations will be the (generalized) pseudoinverse recalculated|
 |(gen\_samples)|integer| *only pseudo_backprop and gen_pseudo:* how many examples are used for calculating the generalized pseudo-inverse|
+|weight_init| "kaiming_normal_", "uniform_", "zeros_" | initialization method for weights (standard: uniform_). See [torch.nn.init](https://pytorch.org/docs/stable/nn.init.html) page for meaning |
+|(backwards_weight_init)| "kaiming_normal_", "uniform_", "zeros_" | *only FA and dyn-pseudo:* initialization method for backwards weights (standard: uniform_)|
+|weight_rescale| float | rescaling factor for weights|
+|(backwards_weight_rescale)| float | *only FA and dyn-pseudo:*  rescaling factor for weights|
 
 The potential entries for the model\_type are:
 - __backprop__: the standard backpropagation algorithm.
