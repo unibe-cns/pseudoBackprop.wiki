@@ -76,7 +76,7 @@ Entries: (entries in brackets are only required by specific models)
 |weight_init| "kaiming_normal_", "uniform_", "zeros_" | initialization method for weights (standard: uniform_). See [torch.nn.init](https://pytorch.org/docs/stable/nn.init.html) page for meaning |
 |(backwards_weight_init)| "kaiming_normal_", "uniform_", "zeros_" | *only FA and dyn-pseudo:* initialization method for backwards weights (standard: uniform_)|
 |weight_rescale| float | rescaling factor for weights|
-|(backwards_weight_rescale)| float | *only FA and dyn-pseudo:*  rescaling factor for weights|
+|(backwards_weight_rescale)| float | *only FA and dyn-pseudo:*  rescaling factor for backwards weights|
 
 The potential entries for the model\_type are:
 - __backprop__: the standard backpropagation algorithm.
