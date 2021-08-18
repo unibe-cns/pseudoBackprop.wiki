@@ -26,12 +26,24 @@ The testing takes the saved configuration and gets the loss and classification r
 
 Command for training:
 ```bash
-python -m pseudo_backprop.experiments.train_mnist --params model_config.json
+python -m pseudo_backprop.experiments.train_mnist --params CONFIG_FILE.json --per_images PER_IMAGES
 ```
 Command for testing:
 ```bash
-python -m pseudo_backprop.experiments.test_mnist --params model_config.json
+python -m pseudo_backprop.experiments.test_mnist --params CONFIG_FILE.json --dataset DATASET --per_images PER_IMAGES
 ```
+
+Options for train_mnist:
+- params: parameter file to load
+- per_images: how often the model is saved. Can also be specified in the CONFIG_FILE.json
+
+Options for test_mnist:
+- params: parameter file to load
+- dataset: train or test
+- per_images: how often the model is tested. Should be equal or multiple of number used in training. Can also be specified in the CONFIG_FILE.json
+
+
+
 
 An example for the _model_config.json_ file is:
 ```json
@@ -68,6 +80,7 @@ Entries: (entries in brackets are only required by specific models)
 |random\_seed|int|Random number seed to be set|
 |dataset|string|Dataset to be used: mnist or cifar10|
 |dataset\_path|string, relative path|path to the dataset, if not found it will be downloaded|
+|per_images|int|how often the model is saved and tested. For MNIST, chose e.g. 60000|
 |(backwards_learning_rate)| float or list of floats | *only dyn_pseudo:* backwards learning rate|
 |(size_of_regularizer)| float or list of floats | *only dyn_pseudo:* size of regularizers in each layer |
 |(regularizer_decay)| **false** or float or list of floats | *only dyn_pseudo:* if nonzero, mismatch energy is calculated. If this is constant, regularizer is multiplied by decay constant |
