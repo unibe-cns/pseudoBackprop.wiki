@@ -75,6 +75,7 @@ Entries: (entries in brackets are only required by specific models)
 |model\_folder|str, relative path|folder to create the output to|
 |model\_type|string|The used model. See explanation below.|
 |learning\_rate|float|the learning rate|
+|optimizer|"SGD" or "Adam"|Optimization algorithm. [Standard parameters](https://pytorch.org/docs/stable/optim.html) are used|
 |momentum|float|the momentum term in the pytorch sgd grad descent optimization|
 |weight\_decay|float|weight decay term with L2 regularization|
 |random\_seed|int|Random number seed to be set|
