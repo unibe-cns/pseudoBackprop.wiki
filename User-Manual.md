@@ -69,6 +69,7 @@ Entries: (entries in brackets are only required by specific models)
 
 | Entry        | Type           | Meaning  |
 | :------------- |:-------------| -----:|
+|criterion|"MSELoss" or "CrossEntropyLoss"| loss function (standard: MSELoss)|
 |batch\_size|number| size of minibatch; number of examples used per iteration|
 |layers|list of integers|Number of neurons in the layers. The first layer is the input.|
 |epochs|integer|Length of training. One epoch is one training on the whole training set|
